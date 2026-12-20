@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Baby's Timetable </title>
+    <link rel="stylesheet" href="timetable.css">
+</head>
+<body>
+   
+    <div class="table">
+     <table>
+        <caption> FIRST SEMESTER TIMETABLE </caption>
+        <thead>
+            <tr>
+                <th scope="col" id="time"> DAY/TIME </th>
+                <th scope="col" class="time"> 8:00AM - 9:00AM </th>
+                <th scope="col" class="time"> 9:00AM - 10AM </th>
+                <th scope="col" class="time"> 10:00AM - 11AM </th>
+                <th scope="col" class="time"> 11:00AM - 12PM </th>
+                <th scope="col" class="time"> 12:00PM - 1PM </th>
+                <th scope="col" class="time"> 1:00PM - 2PM </th> 
+                <th scope="col" class="time"> 2:00PM - 3PM </th>
+                <th scope="col" class="time"> 3:00PM - 4PM </th>
+                <th scope="col" class="time"> 4:00PM - 5PM </th>
+            </tr>
+</thead>
+
+<tbody>
+            <tr>
+                <th scope="row" id="mon"> MONDAY </th>
+                 <td class="phy001"> PHY 001 </td>
+                <td class="chm001"> CHM 001 </td>
+                <td colspan="3" class="free"> FREE </td>
+                <td class="break" rowspan="5"> BREAK </td>
+                <td colspan="3" class="phy002"> PHY 002  </td>
+</tr>
+               <tr>
+                <th scope="row" id="tues"> TUESDAY </th>
+                <td class="chm002"> CHM 002 </td>
+                <td colspan="2" class="phy001"> PHY 001 </td>
+                <td colspan="2" class="bio002"> BIO 002 </td>
+                <td colspan="3" class="practical"> PHYSICS PRACTICAL </td>
+                </tr>
+
+                <tr>
+                <th scope="row" id="wed"> WEDNESDAY </th>
+                <td class="chm002" colspan="2"> CHM 002 </td>
+                <td class="practical" colspan="3"> BIOLOGY PRACTICAL </td>
+                <td class="free" colspan="3"> FREE</td>
+                </tr>
+
+                <tr>
+                <th scope="row" id="thurs"> THURSDAY </th>
+                <td class="chm002"> CHM 002</td>
+                <td class="chm001"> CHM 001</td>
+                <td class="practical" colspan="3"> CHEMISTRY PRACTICAL </td>
+                <td class="bio001" colspan="3"> BIO 001</td>
+                </tr>
+
+                <tr>
+                <th scope="row" id="fri"> FRIDAY </th>
+                <td class="bio002" colspan="2"> BIO 002 </td>
+                <td class="chm001" colspan="2"> CHM 001</td>
+                <td class="free"> FREE </td>
+                <td class="free" colspan="3"> FREE </td>
+            </tr>
+        </tbody>
+     </table>
+     </div>
+
+     <footer> NOTE: CLASSES START BY 8:30 ON MONDAYS AND FRIDAYS.</footer>
+</body>
+</html>
